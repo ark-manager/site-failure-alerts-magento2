@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Store:etc/config.xsd">
+    <default>
+        <site_failure_alerts>
+            <general>
+                <enabled>1</enabled>
+                <recipients/>
+                <home_url/>
+                <check_cron>1</check_cron>
+                <cron_minutes>30</cron_minutes>
+                <cron_errors_24h>10</cron_errors_24h>
+                <check_orders>1</check_orders>
+                <orders_hours>24</orders_hours>
+                <check_stuck>1</check_stuck>
+                <stuck_days>3</stuck_days>
+                <check_pending_payment>1</check_pending_payment>
+                <pending_payment_hours>6</pending_payment_hours>
+                <check_emails>1</check_emails>
+                <check_indexers>1</check_indexers>
+                <check_home>1</check_home>
+                <check_admin>1</check_admin>
+            </general>
+        </site_failure_alerts>
+    </default>
+</config>

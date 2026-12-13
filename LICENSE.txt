@@ -1,0 +1,5 @@
+Site Failure Alerts for Magento 2
+Copyright (c) 2026 Agency Resource Keeper
+
+Licensed under the Open Software License 3.0 (OSL-3.0): https://opensource.org/license/osl-3-0-php
+

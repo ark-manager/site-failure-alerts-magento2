@@ -1,0 +1,4 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Email:etc/email_templates.xsd">
+    <template id="site_failure_alerts_alert" label="Site Failure Alerts alert" file="alert.html" type="text" module="AgencyResourceKeeper_SiteFailureAlerts" area="frontend"/>
+</config>

@@ -1,0 +1,77 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <section id="site_failure_alerts" translate="label" sortOrder="900" showInDefault="1">
+            <label>Site Failure Alerts</label>
+            <tab>advanced</tab>
+            <resource>AgencyResourceKeeper_SiteFailureAlerts::config</resource>
+            <group id="general" translate="label" sortOrder="10" showInDefault="1">
+                <label>Alerts when the store fails quietly</label>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1">
+                    <label>Enabled</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="recipients" translate="label" type="text" sortOrder="30" showInDefault="1">
+                    <label>Send alerts to</label>
+                    <comment>Comma-separated. Empty = the General Contact e-mail.</comment>
+                </field>
+                <field id="check_cron" translate="label" type="select" sortOrder="40" showInDefault="1">
+                    <label>Cron stopped or failing</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="cron_minutes" translate="label" type="text" sortOrder="50" showInDefault="1">
+                    <label>Minutes without cron</label>
+                    <validate>validate-digits</validate>
+                </field>
+                <field id="cron_errors_24h" translate="label" type="text" sortOrder="60" showInDefault="1">
+                    <label>Cron errors/missed jobs in 24 hours</label>
+                    <validate>validate-digits</validate>
+                </field>
+                <field id="check_orders" translate="label" type="select" sortOrder="70" showInDefault="1">
+                    <label>No new orders</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="orders_hours" translate="label" type="text" sortOrder="80" showInDefault="1">
+                    <label>Hours without a new order</label>
+                    <validate>validate-digits</validate>
+                </field>
+                <field id="check_stuck" translate="label" type="select" sortOrder="90" showInDefault="1">
+                    <label>Paid orders left in Processing</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="stuck_days" translate="label" type="text" sortOrder="100" showInDefault="1">
+                    <label>Days an order may stay in Processing</label>
+                    <validate>validate-digits</validate>
+                </field>
+                <field id="check_pending_payment" translate="label" type="select" sortOrder="110" showInDefault="1">
+                    <label>Orders stuck in Pending Payment</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="pending_payment_hours" translate="label" type="text" sortOrder="120" showInDefault="1">
+                    <label>Hours an order may stay in Pending Payment</label>
+                    <validate>validate-digits</validate>
+                </field>
+                <field id="check_emails" translate="label" type="select" sortOrder="130" showInDefault="1">
+                    <label>Order confirmation e-mails not sent</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="check_indexers" translate="label" type="select" sortOrder="140" showInDefault="1">
+                    <label>Indexers needing a reindex</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="check_home" translate="label" type="select" sortOrder="150" showInDefault="1">
+                    <label>Home page blank or not answering</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+                <field id="home_url" translate="label" type="text" sortOrder="160" showInDefault="1">
+                    <label>Page to open</label>
+                    <comment>Empty = the default store home page.</comment>
+                </field>
+                <field id="check_admin" translate="label" type="select" sortOrder="170" showInDefault="1">
+                    <label>New admin user</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
