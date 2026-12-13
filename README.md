@@ -56,3 +56,8 @@ one prioritised list: what needs a person now, what can wait, and what can be le
 ## Requirements
 
 Magento Open Source / Adobe Commerce 2.4.4+ or Mage-OS, PHP 8.1+.
+
+## Read more
+
+- [Magento 2 cron not running: the store looks fine, the work behind it stopped](https://www.ark-manager.com/magento-cron-not-running/)
+- [Free site failure alerts for every platform](https://www.ark-manager.com/free-site-failure-alerts/)
